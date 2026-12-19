@@ -1,0 +1,23 @@
+/* Skyring Courier page frame: the game is one canvas, letterboxed on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #2b3a5e 0%, #141c30 55%, #0a0f1e 100%);
+  color: #dfe8f5;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#sky {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(160,190,230,.25);
+  background: #87b5dd;
+  cursor: crosshair;
+}
+#hint {
+  margin-top: 10px; text-align: center; font-size: 13px; letter-spacing: .04em;
+  color: #93a7c4; user-select: none;
+}
+@media (max-height: 760px) { #hint { display: none; } }
